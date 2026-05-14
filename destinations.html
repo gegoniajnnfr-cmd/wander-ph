@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | WanderPH Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html">Wander<span>PH</span></a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" id="navToggle">Menu</button>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html" class="is-active">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+
+<section class="page-hero">
+    <h1>Destinations</h1>
+    <p>Filter by region or category — layout uses CSS Grid.</p>
+</section>
+
+<section class="section">
+    <form class="filter-bar" method="get" action="destinations.html" id="destinationsFilterForm">
+        <div class="filter-group">
+            <label for="region">Region</label>
+            <select name="region" id="region">
+                <option value="">All regions</option>
+                <option value="Luzon">Luzon</option>
+                <option value="Visayas">Visayas</option>
+                <option value="Mindanao">Mindanao</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label for="category">Category</label>
+            <select name="category" id="category">
+                <option value="">All categories</option>
+                <option value="Beach">Beach</option>
+                <option value="Mountain">Mountain</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Culture">Culture</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Apply filters</button>
+        <a class="btn btn-ghost" href="destinations.html">Clear</a>
+    </form>
+
+    <p class="notice" id="destinationsEmpty" hidden>No destinations match your filters.</p>
+
+    <div class="grid grid-cards" id="destinationsGrid">
+        <article class="card destination-card" data-region="Luzon" data-category="Beach">
+            <a href="destination-palawan.html" class="card-image-link">
+                <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" alt="" loading="lazy" width="400" height="260">
+                <span class="badge">Luzon</span>
+            </a>
+            <div class="card-body">
+                <h2><a href="destination-palawan.html">Palawan</a></h2>
+                <p class="meta">Beach</p>
+                <p>Limestone cliffs, lagoons, and world-class diving.</p>
+                <a class="btn btn-ghost" href="destination-palawan.html">View details</a>
+            </div>
+        </article>
+        <article class="card destination-card" data-region="Luzon" data-category="Mountain">
+            <a href="destination-baguio.html" class="card-image-link">
+                <img src="https://images.unsplash.com/photo-1596422847653-1385cc40f94d?w=800" alt="" loading="lazy" width="400" height="260">
+                <span class="badge">Luzon</span>
+            </a>
+            <div class="card-body">
+                <h2><a href="destination-baguio.html">Baguio</a></h2>
+                <p class="meta">Mountain</p>
+                <p>Cool weather, parks, and art-filled sessions road.</p>
+                <a class="btn btn-ghost" href="destination-baguio.html">View details</a>
+            </div>
+        </article>
+        <article class="card destination-card" data-region="Mindanao" data-category="Adventure">
+            <a href="destination-siargao.html" class="card-image-link">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="" loading="lazy" width="400" height="260">
+                <span class="badge">Mindanao</span>
+            </a>
+            <div class="card-body">
+                <h2><a href="destination-siargao.html">Siargao</a></h2>
+                <p class="meta">Adventure</p>
+                <p>Surf capital of the Philippines with mangrove tours.</p>
+                <a class="btn btn-ghost" href="destination-siargao.html">View details</a>
+            </div>
+        </article>
+        <article class="card destination-card" data-region="Luzon" data-category="Culture">
+            <a href="destination-batanes.html" class="card-image-link">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="" loading="lazy" width="400" height="260">
+                <span class="badge">Luzon</span>
+            </a>
+            <div class="card-body">
+                <h2><a href="destination-batanes.html">Batanes</a></h2>
+                <p class="meta">Culture</p>
+                <p>Rolling hills, stone houses, and dramatic coastlines.</p>
+                <a class="btn btn-ghost" href="destination-batanes.html">View details</a>
+            </div>
+        </article>
+    </div>
+</section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <strong>WanderPH</strong>
+                <p>Philippine destinations, curated packages, and trip inspiration.</p>
+            </div>
+            <div>
+                <strong>Explore</strong>
+                <ul class="footer-links">
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Travel packages</a></li>
+                    <li><a href="contact.html">Book / inquire</a></li>
+                </ul>
+            </div>
+            <div>
+                <strong>Static site</strong>
+                <p>Plain HTML — add a backend or service if you need forms and a database.</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 WanderPH — Travel website project.</p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

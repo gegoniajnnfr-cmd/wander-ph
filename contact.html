@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | WanderPH Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html">Wander<span>PH</span></a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" id="navToggle">Menu</button>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="is-active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+
+<section class="page-hero">
+    <h1>Contact &amp; booking</h1>
+    <p>Submit an inquiry — this static version shows a confirmation only; connect a server to store submissions.</p>
+</section>
+
+<section class="section contact-section">
+    <div class="contact-grid">
+        <div>
+            <div class="alert alert-success" role="status" id="inquirySuccess" hidden>Thank you! Your inquiry is ready to send — wire this form to your backend or a form service to save it.</div>
+
+            <div class="alert alert-error" role="alert" id="inquiryError" hidden>
+                <ul id="inquiryErrorList"></ul>
+            </div>
+
+            <form class="booking-form" id="bookingForm" novalidate>
+                <div class="form-row">
+                    <label for="full_name">Full name <span class="req">*</span></label>
+                    <input type="text" id="full_name" name="full_name" required maxlength="150"
+                           autocomplete="name">
+                </div>
+                <div class="form-row">
+                    <label for="email">Email <span class="req">*</span></label>
+                    <input type="email" id="email" name="email" required maxlength="150"
+                           autocomplete="email">
+                </div>
+                <div class="form-row">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" maxlength="40" pattern="[0-9+\s\-()]*"
+                           autocomplete="tel">
+                </div>
+                <div class="form-row">
+                    <label for="package_or_destination">Package / destination <span class="req">*</span></label>
+                    <input type="text" name="package_or_destination" id="package_or_destination" list="package-list" required maxlength="200">
+                    <datalist id="package-list">
+                        <option value="Baguio Weekend Escape"></option>
+                        <option value="Palawan Island Hopper"></option>
+                        <option value="Coron Wreck &amp; Reef"></option>
+                        <option value="Siargao Surf Camp"></option>
+                        <option value="Batanes Heritage Trail"></option>
+                    </datalist>
+                </div>
+                <div class="form-row form-row-split">
+                    <div>
+                        <label for="travel_date">Travel date <span class="req">*</span></label>
+                        <input type="date" id="travel_date" name="travel_date" required>
+                    </div>
+                    <div>
+                        <label for="guests">Guests <span class="req">*</span></label>
+                        <input type="number" id="guests" name="guests" min="1" max="50" required value="2">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" maxlength="5000"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send inquiry</button>
+            </form>
+        </div>
+        <aside class="card contact-aside">
+            <h2>Visit</h2>
+            <p>Demo map — replace with your office or a default region.</p>
+            <div class="map-wrap map-wrap-small">
+                <iframe
+                    title="Philippines overview"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8000000!2d121.774017!3d12.879721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32405321522087e9%3A0xbc5e3fce64ca9e63!2sPhilippines!5e0!3m2!1sen!2sph!4v1"
+                    width="400"
+                    height="280"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </aside>
+    </div>
+</section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <strong>WanderPH</strong>
+                <p>Philippine destinations, curated packages, and trip inspiration.</p>
+            </div>
+            <div>
+                <strong>Explore</strong>
+                <ul class="footer-links">
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Travel packages</a></li>
+                    <li><a href="contact.html">Book / inquire</a></li>
+                </ul>
+            </div>
+            <div>
+                <strong>Static site</strong>
+                <p>Plain HTML — add a backend or service if you need forms and a database.</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 WanderPH — Travel website project.</p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
